@@ -2,6 +2,10 @@
   <div id="app">
     <header class="app-header">
       <h1>WoWQuote2 Manager</h1>
+      <nav class="legal-links">
+        <a href="https://legal.tehwolf.de/impressum" target="_blank" rel="noopener noreferrer">Impressum</a>
+        <a href="https://legal.tehwolf.de/datenschutz" target="_blank" rel="noopener noreferrer">Datenschutz</a>
+      </nav>
     </header>
 
     <div class="layout">
