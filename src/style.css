@@ -215,6 +215,21 @@ tbody tr.new-entry:hover { background: var(--surface-active2-hover); }
 }
 .status-bar.error { color: var(--red); }
 
+/* ─── NARROW SCREENS ─── */
+/* Sidebar and entry list stacked, the page scrolls as a whole. */
+@media (max-width: 700px) {
+  #app { height: auto; overflow: visible; }
+  .layout { display: flex; flex-direction: column; overflow: visible; }
+  .sidebar { border-right: 0; border-bottom: 1px solid var(--border); }
+  .sidebar-section:last-child { border-bottom: 0; }
+  /* Without its own box .main no longer confines the sticky status bar, which
+     therefore stays at the viewport bottom while the sidebar is in view, too. */
+  .main { display: contents; }
+  .entry-list-wrapper { flex: none; }
+  .entry-list { flex: none; min-height: 240px; max-height: 70vh; }
+  .status-bar { position: sticky; bottom: 0; overflow-wrap: anywhere; }
+}
+
 /* ─── BUTTONS ─── */
 .btn {
   display: inline-flex;
